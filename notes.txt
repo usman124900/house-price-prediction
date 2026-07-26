@@ -1,0 +1,7 @@
+Day 8 - House Price Dataset Observations
+
+1. Dataset Dimensions: The dataset contains 1,460 rows (houses) and 81 columns (features).
+2. Target Variable: The target variable is 'SalePrice', which is a continuous numerical column ranging from $34,900 to $755,000 with a mean of ~$180,921.
+3. Feature Data Types: The dataset contains 38 numerical columns (int64/float64) and 43 categorical/text columns (object).
+4. Heavily Missing Columns: Features like PoolQC (1453 missing), MiscFeature (1406 missing), Alley (1369 missing), and Fence (1179 missing) are missing over 80% of their data[cite: 3].
+5. Structural Missing Data: Missing values in garage features (81 missing) and basement features (37-38 missing) occur together, indicating these properties simply lack garages or basements[cite: 3].
